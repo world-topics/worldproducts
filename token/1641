@@ -1,0 +1,15 @@
+{
+  "name": "Nowhere Fruit Basket",
+  "description": "A lonely and empty fruit basket sits on a table covered with a white tablecloth inside a bleak Nowhere home. The empty basket contains only a handwritten sign saying ‘finding home soon’ and is patiently waiting to be filled with a delightful variety of fresh fruits harvested from all over the world. In the background, the Nowhere blank flag hangs with a question mark on the wall, adding a touch of unknown destiny and mysterious intrigue.",
+  "external_url": "https://world-topics.github.io/worldproducts",
+  "image": "https://storage.10001mb.com/collection/worldproducts/token/0.png",
+  "attributes": [
+    { "trait_type": "Country", "value": "Nowhere" },
+    { "trait_type": "Category", "value": "Food" },
+    { "trait_type": "Type", "value": "Fruits" },
+    { "trait_type": "Count", "value": 0 },
+    { "trait_type": "Container", "value": "Basket" },
+    { "trait_type": "Cloth", "value": "White" },
+    { "trait_type": "Birthday", "display_type": "date", "value": 1796029029 }
+  ]
+}

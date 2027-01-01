@@ -1,0 +1,15 @@
+{
+  "name": "Bolivian Fruit Basket",
+  "description": "A beautiful and colorful fruit basket sits on a table covered with a pink tablecloth inside a cozy Bolivian home. The basket is filled with a delightful variety of fresh fruits, including achachas, apples, banana passionfruits, bananas, cherries, custard apples, mangoes, papayas, peaches, pineapples, plantains, and tangerines. In the background, the Bolivian national flag hangs proudly on the wall, adding a touch of national identity and cultural charm.",
+  "external_url": "https://world-topics.github.io/worldproducts",
+  "image": "https://storage.10001mb.com/collection/worldproducts/token/2.png",
+  "attributes": [
+    { "trait_type": "Country", "value": "Bolivia" },
+    { "trait_type": "Category", "value": "Food" },
+    { "trait_type": "Type", "value": "Fruits" },
+    { "trait_type": "Count", "value": 12 },
+    { "trait_type": "Container", "value": "Basket" },
+    { "trait_type": "Cloth", "value": "Pink" },
+    { "trait_type": "Birthday", "display_type": "date", "value": 1795586506 }
+  ]
+}

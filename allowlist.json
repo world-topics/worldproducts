@@ -1,0 +1,15 @@
+{
+  "0x29630a211141CD38d9AB2ece1297D2F88E7FfbA0": {
+    "mintParams": {
+      "mintPrice": "0",
+      "maxTotalMintableByWallet": 5,
+      "startTime": 1796083200,
+      "endTime": 1806537600,
+      "dropStageIndex": 1,
+      "maxTokenSupplyForStage": 5,
+      "feeBps": 1000,
+      "restrictFeeRecipients": true
+    },
+    "proof": []
+  }
+}
